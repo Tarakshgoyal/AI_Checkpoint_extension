@@ -1,0 +1,29 @@
+{
+  "name": "ai-chat-checkpoints",
+  "version": "1.0.0",
+  "description": "Chrome extension for organizing AI conversations with checkpoints",
+  "private": true,
+  "workspaces": [
+    "extension",
+    "dashboard"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm run install:extension && npm run install:dashboard",
+    "install:extension": "cd extension && npm install",
+    "install:dashboard": "cd dashboard && npm install",
+    "dev:extension": "cd extension && npm run dev",
+    "dev:dashboard": "cd dashboard && npm start",
+    "build:extension": "cd extension && npm run build",
+    "build:dashboard": "cd dashboard && npm run build",
+    "lint": "npm run lint:extension && npm run lint:dashboard",
+    "lint:extension": "cd extension && npm run lint",
+    "lint:dashboard": "cd dashboard && npm run lint"
+  },
+  "devDependencies": {
+    "prettier": "^3.0.0",
+    "eslint": "^8.0.0"
+  },
+  "keywords": ["chrome-extension", "ai", "chat", "checkpoints", "react"],
+  "author": "AI Checkpoint Team",
+  "license": "MIT"
+}
